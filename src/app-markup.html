@@ -1,0 +1,427 @@
+
+<!-- ═══════════════════════════════════ LANDING ═══════════════════════════════════ -->
+<div id="landing">
+
+  <nav class="l-nav">
+    <div class="l-logo">Medi<span>Core</span></div>
+    <ul class="l-nav-links">
+      <li><a href="#" onclick="showPage('hospitals')">Hospitals</a></li>
+      <li><a href="#" onclick="showPage('doctors')">Doctors</a></li>
+      <li><a href="#" onclick="showPage('tracker')">Medicine Tracker</a></li>
+      <li><a href="#" onclick="showPage('about')">About</a></li>
+    </ul>
+    <div style="display:flex;gap:.65rem">
+      <button class="btn-outline" onclick="login()">Log in</button>
+      <button class="btn-accent" onclick="login()">Get Started</button>
+    </div>
+  </nav>
+
+  <div class="hero">
+    <div>
+      <div class="hero-badge"><span class="pulse"></span>AI-powered healthcare platform</div>
+      <h1>Your health,<br><span class="c1">intelligently</span><br><span class="c2">managed.</span></h1>
+      <p class="hero-sub">Find hospitals and doctors nearby, book appointments, track prescriptions, and never miss a dose — all in one place.</p>
+      <div class="hero-actions">
+        <button class="hero-btn-p" onclick="login()">Get Started Free</button>
+        <button class="hero-btn-g" onclick="login()">See Dashboard →</button>
+      </div>
+    </div>
+    <div class="hero-cards">
+      <div class="hcard">
+        <div class="hcard-top">
+          <span class="hcard-label">Live Vitals — Aisha R.</span>
+          <span class="hcard-status"><span class="sdot"></span>Monitoring</span>
+        </div>
+        <div class="vitals-row">
+          <div class="vital"><div class="vital-val">72</div><span class="vital-unit">bpm</span><div class="vital-name">Heart Rate</div></div>
+          <div class="vital"><div class="vital-val">118<span style="font-size:.9rem;opacity:.5">/76</span></div><span class="vital-unit">mmHg</span><div class="vital-name">Blood Pressure</div></div>
+          <div class="vital"><div class="vital-val">98<span style="font-size:.9rem;opacity:.5">%</span></div><span class="vital-unit">SpO₂</span><div class="vital-name">Oxygen</div></div>
+        </div>
+        <div class="ecg-wrap">
+          <svg class="ecg-svg" viewBox="0 0 800 40" preserveAspectRatio="none" fill="none">
+            <polyline points="0,20 60,20 80,20 90,4 100,36 110,8 120,20 200,20 260,20 270,4 280,36 290,8 300,20 380,20 440,20 450,4 460,36 470,8 480,20 560,20 620,20 630,4 640,36 650,8 660,20 740,20 800,20" stroke="rgba(62,184,240,0.65)" stroke-width="1.5"/>
+          </svg>
+        </div>
+      </div>
+      <div class="hcard">
+        <div class="appt-mini">
+          <div class="appt-av">DR</div>
+          <div class="appt-info"><div class="appt-name">Dr. Riya Mehta</div><div class="appt-spec">Cardiologist · AIIMS Delhi</div></div>
+          <div class="appt-time"><div class="appt-t">10:30 AM</div><div class="appt-d">Tomorrow</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 3 KEY FEATURES -->
+  <div class="key-features">
+    <div style="text-align:center;margin-bottom:2rem">
+      <div style="font-size:.72rem;color:var(--accent);letter-spacing:.8px;text-transform:uppercase;margin-bottom:.5rem">Why MediCore</div>
+      <div class="syne" style="font-size:1.6rem;font-weight:800;letter-spacing:-.5px">Three things we do exceptionally well</div>
+    </div>
+    <div class="kf-grid">
+      <div class="kf-card">
+        <div class="kf-icon">🏥</div>
+        <div class="kf-title">Find care instantly</div>
+        <p class="kf-desc">Locate nearby hospitals and verified specialists with real-time availability, ER wait times, and one-tap emergency mode.</p>
+        <button class="kf-cta" onclick="login();showPage('hospitals')">Explore hospitals →</button>
+      </div>
+      <div class="kf-card">
+        <div class="kf-icon g">💊</div>
+        <div class="kf-title">Never miss a dose</div>
+        <p class="kf-desc">Smart medicine alarms, compliance streaks, and instant drug interaction warnings keep you and your family on track.</p>
+        <button class="kf-cta" onclick="login();showPage('tracker')">See tracker →</button>
+      </div>
+      <div class="kf-card">
+        <div class="kf-icon r">📋</div>
+        <div class="kf-title">All your records, one place</div>
+        <p class="kf-desc">Store and scan prescriptions digitally. Your full health history — appointments, vitals, meds — always at your fingertips.</p>
+        <button class="kf-cta" onclick="login();showPage('prescriptions')">View records →</button>
+      </div>
+    </div>
+  </div>
+
+  <footer class="l-footer">
+    <div class="l-logo">Medi<span>Core</span></div>
+    <ul class="l-footer-links">
+      <li><a href="#" onclick="login();showPage('about')">About</a></li>
+      <li><a href="#" onclick="login();showPage('contact')">Contact</a></li>
+      <li><a href="#" onclick="login();showPage('privacy')">Privacy</a></li>
+      <li><a href="#" onclick="login();showPage('privacy')">Terms</a></li>
+    </ul>
+    <div class="l-copy">© 2026 MediCore</div>
+  </footer>
+</div>
+
+<!-- ═══════════════════════════════════ APP ═══════════════════════════════════ -->
+<div id="app">
+  <!-- TOP BAR -->
+  <div class="topbar">
+    <div class="topbar-left">
+      <div class="topbar-logo">Medi<span>Core</span></div>
+      <div class="topbar-title" id="topbar-title">Dashboard</div>
+    </div>
+    <div class="topbar-right">
+      <button class="notif-btn" onclick="showPage('notifications')">🔔 <span class="notif-badge" id="notif-badge">3</span></button>
+      <button class="btn-outline" style="font-size:.8rem;padding:.35rem .85rem" onclick="logout()">Log out</button>
+      <div class="avatar-btn">AR</div>
+    </div>
+  </div>
+
+  <div class="app-body">
+    <!-- SIDEBAR -->
+    <div class="sidebar">
+      <div class="sidebar-section">Main</div>
+      <button class="nav-item active" onclick="showPage('dashboard')" id="nav-dashboard">
+        <svg class="nav-icon" viewBox="0 0 16 16" fill="none"><rect x="1" y="1" width="6" height="6" rx="1.5" fill="currentColor" opacity=".7"/><rect x="9" y="1" width="6" height="6" rx="1.5" fill="currentColor" opacity=".7"/><rect x="1" y="9" width="6" height="6" rx="1.5" fill="currentColor" opacity=".7"/><rect x="9" y="9" width="6" height="6" rx="1.5" fill="currentColor" opacity=".7"/></svg>
+        Dashboard
+      </button>
+      <div class="sidebar-section">Healthcare</div>
+      <button class="nav-item" onclick="showPage('hospitals')" id="nav-hospitals">
+        <svg class="nav-icon" viewBox="0 0 16 16" fill="none"><rect x="2" y="4" width="12" height="11" rx="1.5" stroke="currentColor" stroke-width="1.3"/><path d="M6 15V10h4v5" stroke="currentColor" stroke-width="1.3"/><path d="M6 7h4M8 5v4" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg>
+        Hospitals
+      </button>
+      <button class="nav-item" onclick="showPage('doctors')" id="nav-doctors">
+        <svg class="nav-icon" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="5" r="3" stroke="currentColor" stroke-width="1.3"/><path d="M2 14c0-3.314 2.686-5 6-5s6 1.686 6 5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg>
+        Doctors
+      </button>
+      <button class="nav-item" onclick="showPage('prescriptions')" id="nav-prescriptions">
+        <svg class="nav-icon" viewBox="0 0 16 16" fill="none"><rect x="3" y="1" width="10" height="14" rx="2" stroke="currentColor" stroke-width="1.3"/><path d="M6 5h4M6 8h4M6 11h2" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg>
+        Prescriptions
+      </button>
+      <button class="nav-item" onclick="showPage('tracker')" id="nav-tracker">
+        <svg class="nav-icon" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6.5" stroke="currentColor" stroke-width="1.3"/><path d="M8 4.5v4l2.5 1.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg>
+        Medicine Tracker
+      </button>
+      <div class="sidebar-section">Tools</div>
+      <button class="nav-item" onclick="showPage('symptom')" id="nav-symptom">
+        <svg class="nav-icon" viewBox="0 0 16 16" fill="none"><path d="M8 2a5 5 0 100 10A5 5 0 008 2z" stroke="currentColor" stroke-width="1.3"/><path d="M8 6v3M8 10.5v.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        Symptom Checker
+      </button>
+      <button class="nav-item" onclick="showPage('family')" id="nav-family">
+        <svg class="nav-icon" viewBox="0 0 16 16" fill="none"><circle cx="5" cy="5" r="2.5" stroke="currentColor" stroke-width="1.3"/><circle cx="11" cy="5" r="2.5" stroke="currentColor" stroke-width="1.3"/><path d="M1 14c0-2.21 1.79-4 4-4s4 1.79 4 4" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/><path d="M11 10c1.657 0 3 1.343 3 3" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg>
+        Family Profiles
+      </button>
+      <button class="nav-item" onclick="showPage('feedback')" id="nav-feedback">
+        <svg class="nav-icon" viewBox="0 0 16 16" fill="none"><path d="M8 2l1.5 3.2 3.5.5-2.5 2.4.6 3.4L8 10l-3.1 1.5.6-3.4L3 5.7l3.5-.5L8 2z" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/></svg>
+        Feedback
+      </button>
+      <div class="sidebar-section">Info</div>
+      <button class="nav-item" onclick="showPage('notifications')" id="nav-notifications">
+        <svg class="nav-icon" viewBox="0 0 16 16" fill="none"><path d="M8 1a5 5 0 00-5 5v3l-1.5 2h13L13 9V6a5 5 0 00-5-5z" stroke="currentColor" stroke-width="1.3"/><path d="M6.5 13a1.5 1.5 0 003 0" stroke="currentColor" stroke-width="1.3"/></svg>
+        Notifications
+      </button>
+      <button class="nav-item" onclick="showPage('about')" id="nav-about">
+        <svg class="nav-icon" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6.5" stroke="currentColor" stroke-width="1.3"/><path d="M8 7v5M8 5v.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        About
+      </button>
+      <button class="nav-item" onclick="showPage('contact')" id="nav-contact">
+        <svg class="nav-icon" viewBox="0 0 16 16" fill="none"><rect x="1.5" y="3.5" width="13" height="9" rx="1.5" stroke="currentColor" stroke-width="1.3"/><path d="M1.5 5.5l6.5 4 6.5-4" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg>
+        Contact
+      </button>
+    </div>
+
+    <!-- MAIN -->
+    <div class="main">
+
+      <!-- ── DASHBOARD ── -->
+      <div class="page active fade-in" id="page-dashboard">
+        <div class="page-header">
+          <div class="page-title">Good morning, Aisha 👋</div>
+          <div class="page-sub">Here's your health summary for today.</div>
+        </div>
+        <div class="grid-4" style="margin-bottom:1.25rem">
+          <div class="stat-card"><div class="stat-num" id="dash-appt-count">3</div><div class="stat-label">Upcoming appts</div></div>
+          <div class="stat-card"><div class="stat-num" id="dash-compliance">87%</div><div class="stat-label">Med compliance</div></div>
+          <div class="stat-card"><div class="stat-num" id="dash-rx-count">2</div><div class="stat-label">Prescriptions</div></div>
+          <div class="stat-card"><div class="stat-num" style="color:var(--accent2)">Normal</div><div class="stat-label">Vitals status</div></div>
+        </div>
+        <div class="grid-2" style="margin-bottom:1.25rem">
+          <div class="card">
+            <div class="card-title">Upcoming appointments</div>
+            <div id="appt-list"></div>
+          </div>
+          <div class="card">
+            <div class="card-title">Today's medicines</div>
+            <div id="dash-meds-list"></div>
+            <div class="comp-bar-wrap" style="margin-top:.85rem">
+              <div class="comp-label"><span style="color:var(--muted);font-size:.78rem">Weekly compliance</span><span id="dash-comp-pct">87%</span></div>
+              <div class="comp-track"><div class="comp-fill" id="dash-comp-fill" style="width:87%"></div></div>
+            </div>
+          </div>
+        </div>
+        <div class="grid-2">
+          <div class="card">
+            <div class="card-title">Vitals this week</div>
+            <div style="display:flex;gap:1.25rem;margin-bottom:.75rem">
+              <div class="vital" style="text-align:left"><div class="vital-val" style="font-size:1.3rem">72</div><span class="vital-unit">bpm avg</span></div>
+              <div class="vital" style="text-align:left"><div class="vital-val" style="font-size:1.3rem">119/77</div><span class="vital-unit">mmHg avg</span></div>
+              <div class="vital" style="text-align:left"><div class="vital-val" style="font-size:1.3rem">97.8</div><span class="vital-unit">% SpO₂</span></div>
+            </div>
+            <div class="chart-bar-row" id="vitals-chart"></div>
+            <div class="chart-labels" id="vitals-labels"></div>
+          </div>
+          <div class="card">
+            <div class="card-title">Family overview</div>
+            <div style="display:flex;flex-direction:column;gap:.55rem">
+              <div style="display:flex;align-items:center;gap:.75rem;padding:.65rem .85rem;background:var(--surface2);border-radius:9px"><div style="width:32px;height:32px;border-radius:50%;background:rgba(240,165,0,0.15);border:1px solid rgba(240,165,0,0.2);display:flex;align-items:center;justify-content:center;font-size:.72rem;font-weight:600;color:var(--warn)">AR</div><div style="flex:1"><div style="font-size:.85rem;font-weight:500">Aisha (You)</div><div style="font-size:.72rem;color:var(--muted)">2 meds due today</div></div><span class="badge badge-blue">Active</span></div>
+              <div style="display:flex;align-items:center;gap:.75rem;padding:.65rem .85rem;background:var(--surface2);border-radius:9px"><div style="width:32px;height:32px;border-radius:50%;background:rgba(26,255,178,0.1);border:1px solid rgba(26,255,178,0.18);display:flex;align-items:center;justify-content:center;font-size:.72rem;font-weight:600;color:var(--accent2)">MR</div><div style="flex:1"><div style="font-size:.85rem;font-weight:500">Mom (Rita)</div><div style="font-size:.72rem;color:var(--muted)">Appt tomorrow 9 AM</div></div><span class="badge badge-green">OK</span></div>
+              <div style="display:flex;align-items:center;gap:.75rem;padding:.65rem .85rem;background:var(--surface2);border-radius:9px"><div style="width:32px;height:32px;border-radius:50%;background:rgba(62,184,240,0.1);border:1px solid var(--border2);display:flex;align-items:center;justify-content:center;font-size:.72rem;font-weight:600;color:var(--accent)">DR</div><div style="flex:1"><div style="font-size:.85rem;font-weight:500">Dad (Rajesh)</div><div style="font-size:.72rem;color:var(--muted)">All meds taken</div></div><span class="badge badge-green">OK</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ── HOSPITALS ── -->
+      <div class="page fade-in" id="page-hospitals">
+        <div class="page-header"><div class="page-title">Hospitals</div><div class="page-sub">Find and compare hospitals near you.</div></div>
+        <div class="emergency-banner">
+          <div class="em-icon">🚨</div>
+          <div class="em-text"><div class="em-title">Emergency mode</div><div class="em-desc">Instantly locate the nearest hospital with a free ER bed.</div></div>
+          <button class="em-btn" id="nearest-er-btn">Find nearest ER</button>
+        </div>
+        <div class="search-row">
+          <input class="search-input" id="hospital-search" placeholder="Search hospitals, specialties..." />
+          <select class="filter-select" id="hospital-type"><option>All types</option><option>Government</option><option>Private</option><option>Clinic</option></select>
+          <select class="filter-select" id="hospital-distance"><option>Any distance</option><option>Within 2 km</option><option>Within 5 km</option><option>Within 10 km</option></select>
+          <select class="filter-select" id="hospital-rating"><option>Any rating</option><option>4+ stars</option><option>3+ stars</option></select>
+        </div>
+        <div id="hosp-list"></div>
+      </div>
+
+      <!-- ── DOCTORS ── -->
+      <div class="page fade-in" id="page-doctors">
+        <div class="page-header"><div class="page-title">Doctors</div><div class="page-sub">Browse verified specialists and book appointments.</div></div>
+        <div class="search-row">
+          <input class="search-input" id="doctor-search" placeholder="Search by name, specialty..." />
+          <select class="filter-select" id="doctor-specialty"><option>All specialties</option><option>Cardiology</option><option>Dermatology</option><option>Neurology</option><option>General</option><option>Orthopedics</option><option>Pediatrics</option></select>
+          <select class="filter-select" id="doctor-hospital"><option>Any hospital</option><option>AIIMS</option><option>Max Healthcare</option><option>Fortis</option><option>Apollo</option><option>Safdarjung</option></select>
+        </div>
+        <div class="grid-3" id="doc-grid"></div>
+
+        <!-- Booking form -->
+        <div style="margin-top:1.75rem" class="card" id="book-form-wrap">
+          <div class="card-title">Book an appointment</div>
+          <div class="grid-2">
+            <div>
+              <div class="form-group"><label class="form-label">Select doctor</label><select class="form-select" id="book-doctor"><option>Dr. Riya Mehta — Cardiologist</option><option>Dr. Sanjay Kumar — Dermatologist</option><option>Dr. Priya Arora — General</option><option>Dr. Arjun Nair — Neurologist</option><option>Dr. Kavita Singh — Pediatrician</option></select></div>
+              <div class="form-group"><label class="form-label">Preferred date</label><input class="form-input" type="date" id="book-date" /></div>
+              <div class="form-group"><label class="form-label">Time slot</label><select class="form-select" id="book-time"><option>9:00 AM</option><option>10:30 AM</option><option>12:00 PM</option><option>2:00 PM</option><option>4:00 PM</option></select></div>
+            </div>
+            <div>
+              <div class="form-group"><label class="form-label">Reason for visit</label><textarea class="form-input" rows="3" id="book-reason" placeholder="Describe your concern briefly..."></textarea></div>
+              <div class="form-group"><label class="form-label">For family member</label><select class="form-select" id="book-member"><option>Aisha (You)</option><option>Mom (Rita)</option><option>Dad (Rajesh)</option></select></div>
+              <button class="btn-accent" id="book-submit" style="width:100%;padding:.7rem;border-radius:9px;font-size:.88rem;margin-top:.25rem">Confirm Booking</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ── PRESCRIPTIONS ── -->
+      <div class="page fade-in" id="page-prescriptions">
+        <div class="page-header"><div class="page-title">Prescriptions</div><div class="page-sub">Store, scan, and manage all your prescriptions.</div></div>
+        <div class="grid-2" style="margin-bottom:1.5rem">
+          <div class="upload-zone" id="upload-rx-zone">
+            <div class="upload-icon">📄</div>
+            <div class="upload-text">Upload a prescription</div>
+            <div class="upload-hint">PDF, JPG, PNG supported · Max 10MB</div>
+            <button class="btn-accent" id="choose-rx-btn" style="margin-top:1rem;padding:.5rem 1.2rem;border-radius:8px;font-size:.82rem">Choose file</button>
+            <input type="file" id="rx-file-input" style="display:none" accept=".pdf,.png,.jpg,.jpeg" />
+          </div>
+          <div class="upload-zone" id="scan-rx-zone">
+            <div class="upload-icon">📸</div>
+            <div class="upload-text">Scan handwritten prescription</div>
+            <div class="upload-hint">We'll extract medicines automatically</div>
+            <button class="btn-outline" id="open-camera-btn" style="margin-top:1rem;padding:.5rem 1.2rem;border-radius:8px;font-size:.82rem">Open camera</button>
+          </div>
+        </div>
+        <div class="card-title" style="margin-bottom:.85rem">Saved prescriptions</div>
+        <div id="rx-list"></div>
+      </div>
+
+      <!-- ── MEDICINE TRACKER ── -->
+      <div class="page fade-in" id="page-tracker">
+        <div class="page-header"><div class="page-title">Medicine Tracker</div><div class="page-sub">Smart alarms, compliance streaks, and interaction warnings.</div></div>
+        <div class="grid-4" style="margin-bottom:1.25rem">
+          <div class="stat-card"><div class="stat-num" id="tracker-med-count">3</div><div class="stat-label">Active medicines</div></div>
+          <div class="stat-card"><div class="stat-num" style="color:var(--accent2)" id="tracker-compliance">87%</div><div class="stat-label">Weekly compliance</div></div>
+          <div class="stat-card"><div class="stat-num" style="color:var(--warn)">12</div><div class="stat-label">Day streak</div></div>
+          <div class="stat-card"><div class="stat-num" style="color:var(--danger)">1</div><div class="stat-label">Interaction alerts</div></div>
+        </div>
+        <div class="grid-2">
+          <div class="card">
+            <div class="card-title">Today's schedule</div>
+            <div id="tracker-meds-list"></div>
+            <button class="btn-accent" id="add-medicine-btn" style="width:100%;margin-top:1rem;padding:.6rem;border-radius:9px;font-size:.85rem">+ Add medicine</button>
+          </div>
+          <div class="card">
+            <div class="card-title">Drug interaction alert</div>
+            <div style="background:rgba(255,107,107,0.06);border:1px solid rgba(255,107,107,0.18);border-radius:10px;padding:1rem;margin-bottom:1rem">
+              <div style="display:flex;align-items:center;gap:.6rem;margin-bottom:.5rem"><span style="font-size:1rem">⚠️</span><span style="font-size:.87rem;font-weight:500;color:var(--danger)">Moderate interaction detected</span></div>
+              <div style="font-size:.8rem;color:var(--muted);line-height:1.65">Metformin + Ibuprofen may reduce kidney function. Monitor blood sugar and avoid prolonged use of NSAIDs.</div>
+            </div>
+            <div class="card-title">Weekly compliance</div>
+            <div class="chart-bar-row" id="tracker-chart"></div>
+            <div class="chart-labels" id="tracker-labels"></div>
+            <div class="comp-bar-wrap" style="margin-top:.5rem">
+              <div class="comp-label"><span style="color:var(--muted);font-size:.78rem">Overall this week</span><span id="tracker-comp-pct">87%</span></div>
+              <div class="comp-track"><div class="comp-fill" id="tracker-comp-fill" style="width:87%"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ── SYMPTOM CHECKER ── -->
+      <div class="page fade-in" id="page-symptom">
+        <div class="page-header"><div class="page-title">Symptom Checker</div><div class="page-sub">Tell us what you're feeling — we'll suggest the right specialist.</div></div>
+        <div class="card" style="max-width:640px">
+          <div class="form-group">
+            <label class="form-label">How long have you had symptoms?</label>
+            <select class="form-select"><option>Less than 24 hours</option><option>1–3 days</option><option>4–7 days</option><option>More than a week</option></select>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Select your symptoms</label>
+            <div class="symptom-tags" id="symptom-tags"></div>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Severity</label>
+            <div style="display:flex;gap:.65rem">
+              <button class="stag sel" id="sev-mild" onclick="setSev('mild')">Mild</button>
+              <button class="stag" id="sev-mod" onclick="setSev('mod')">Moderate</button>
+              <button class="stag" id="sev-sev" onclick="setSev('sev')">Severe</button>
+            </div>
+          </div>
+          <button class="btn-accent" style="width:100%;padding:.7rem;border-radius:9px;font-size:.88rem" onclick="checkSymptoms()">Check symptoms</button>
+          <div class="result-box" id="symptom-result"></div>
+        </div>
+      </div>
+
+      <!-- ── FAMILY PROFILES ── -->
+      <div class="page fade-in" id="page-family">
+        <div class="page-header"><div class="page-title">Family Profiles</div><div class="page-sub">Manage health records for your entire family under one account.</div></div>
+        <div class="grid-3" id="family-grid"></div>
+        <button class="btn-outline" id="add-family-btn" style="margin-top:1.25rem;padding:.65rem 1.4rem;border-radius:9px;font-size:.88rem">+ Add family member</button>
+      </div>
+
+      <!-- ── FEEDBACK ── -->
+      <div class="page fade-in" id="page-feedback">
+        <div class="page-header"><div class="page-title">Doctor Feedback</div><div class="page-sub">Rate your experience and help others find the best care.</div></div>
+        <div class="grid-2">
+          <div>
+            <div class="card-title" style="margin-bottom:.85rem">Recent reviews</div>
+            <div id="review-list"></div>
+          </div>
+          <div class="card">
+            <div class="card-title">Leave a review</div>
+            <div class="form-group"><label class="form-label">Select doctor</label><select class="form-select" id="review-doctor"><option>Dr. Riya Mehta — Cardiologist</option><option>Dr. Sanjay Kumar — Dermatologist</option><option>Dr. Priya Arora — General</option></select></div>
+            <div class="form-group">
+              <label class="form-label">Rating</label>
+              <div style="display:flex;gap:.5rem;margin-top:.25rem" id="rating-stars"></div>
+            </div>
+            <div class="form-group"><label class="form-label">Your review</label><textarea class="form-input" id="review-text" rows="4" placeholder="Share your experience..."></textarea></div>
+            <button class="btn-accent" id="submit-review" style="width:100%;padding:.65rem;border-radius:9px;font-size:.88rem">Submit review</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- ── NOTIFICATIONS ── -->
+      <div class="page fade-in" id="page-notifications">
+        <div class="page-header"><div class="page-title">Notifications</div><div class="page-sub">Your recent alerts and reminders.</div></div>
+        <button class="btn-outline" id="clear-notifs-btn" style="margin-bottom:.85rem;font-size:.8rem;padding:.35rem .75rem">Mark all as read</button>
+        <div id="notif-list"></div>
+      </div>
+
+      <!-- ── ABOUT ── -->
+      <div class="page fade-in" id="page-about">
+        <div class="page-header"><div class="page-title">About MediCore</div><div class="page-sub">Built to make healthcare simple, accessible, and smart.</div></div>
+        <div class="about-section">
+          <h2>Our mission</h2>
+          <p>MediCore was built to remove the friction from healthcare. Finding a doctor, remembering your meds, tracking prescriptions — things that matter most are often the hardest to manage. We're changing that.</p>
+          <h2>What we offer</h2>
+          <p>A complete digital health companion — hospital discovery, specialist booking, prescription management, medicine tracking, and family health coordination — all in one clean, fast interface.</p>
+          <h2>The team</h2>
+          <div class="team-grid">
+            <div class="team-card"><div class="team-av" style="background:rgba(62,184,240,0.12);color:var(--accent)">AK</div><div class="team-name">Arjun Khanna</div><div class="team-role">Co-founder & CEO</div></div>
+            <div class="team-card"><div class="team-av" style="background:rgba(26,255,178,0.1);color:var(--accent2)">SM</div><div class="team-name">Sneha Mishra</div><div class="team-role">Head of Product</div></div>
+            <div class="team-card"><div class="team-av" style="background:rgba(240,165,0,0.1);color:var(--warn)">RV</div><div class="team-name">Rahul Verma</div><div class="team-role">Lead Engineer</div></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ── CONTACT ── -->
+      <div class="page fade-in" id="page-contact">
+        <div class="page-header"><div class="page-title">Contact us</div><div class="page-sub">We're here to help.</div></div>
+        <div class="card" style="max-width:500px">
+          <div class="form-group"><label class="form-label">Your name</label><input class="form-input" id="contact-name" placeholder="Full name" /></div>
+          <div class="form-group"><label class="form-label">Email</label><input class="form-input" id="contact-email" type="email" placeholder="you@email.com" /></div>
+          <div class="form-group"><label class="form-label">Subject</label><select class="form-select" id="contact-subject"><option>Technical support</option><option>Billing</option><option>Feedback</option><option>Other</option></select></div>
+          <div class="form-group"><label class="form-label">Message</label><textarea class="form-input" id="contact-message" rows="4" placeholder="How can we help?"></textarea></div>
+          <button class="btn-accent" id="contact-send" style="width:100%;padding:.7rem;border-radius:9px;font-size:.88rem">Send message</button>
+          <div style="margin-top:1.25rem;padding-top:1rem;border-top:1px solid var(--border)">
+            <div style="font-size:.8rem;color:var(--muted);margin-bottom:.35rem">Or reach us at</div>
+            <div style="font-size:.87rem;color:var(--accent)">support@medicore.health</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ── PRIVACY ── -->
+      <div class="page fade-in" id="page-privacy">
+        <div class="page-header"><div class="page-title">Privacy & Terms</div><div class="page-sub">How we handle your data.</div></div>
+        <div class="about-section">
+          <h2>Privacy policy</h2>
+          <p>MediCore collects only the health data you explicitly provide. We never sell your personal or medical information to third parties. All data is encrypted at rest and in transit using AES-256 and TLS 1.3.</p>
+          <h2>Data storage</h2>
+          <p>Your records are stored on ISO 27001-certified servers. You can export or delete your data at any time from your account settings.</p>
+          <h2>Terms of service</h2>
+          <p>MediCore is a health management tool and not a substitute for professional medical advice. Always consult a licensed physician for medical decisions. By using MediCore you agree to our terms of service.</p>
+          <h2>Contact</h2>
+          <p>For privacy-related queries, contact our Data Protection Officer at privacy@medicore.health.</p>
+        </div>
+      </div>
+
+    </div><!-- /main -->
+  </div><!-- /app-body -->
+</div><!-- /app -->
+
+<div id="toast-wrap" class="toast-wrap"></div>
+
